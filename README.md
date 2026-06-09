@@ -55,7 +55,7 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Default | POST Publish an attractions, PATCH Publish a patch on an attraction, POST Publish a video on an attraction, POST Publish entitlements on an entity, POST Publish an event, PATCH Publish a patch on an event, POST Publish a video on an event, POST Publish extension on an entity, POST Publish a venue, PATCH Publish a patch on a venue |
+| Default | Post publish an attractions, Patch publish a patch on an attraction, Post publish a video on an attraction, Post publish entitlements on an entity, Post publish an event, Patch publish a patch on an event, Post publish a video on an event, Post publish extension on an entity, Post publish a venue, Patch publish a patch on a venue |
 
 ---
 
